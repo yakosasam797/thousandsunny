@@ -1,0 +1,9 @@
+{
+  "entries": [
+    {"store":"P","id":"P-demo-001","date":"2026-12-03","author":"Jinbe","status":"proposed","scope":"Demo booking workflow only","evidence":"Illustrative example; not an actual user approval","content":"Consider a separate supplier-confirmation status per service.","supersedes":[]}
+  ],
+  "mission": {
+    "turn_id":"demo-turn-001","goal":"Explore the booking workflow","status":"Awaiting Roger's direction","mode":"single-model crew (example)","next":"Confirm the business status rule","blockers":"Business rule is not yet approved",
+    "crew":{"Luffy":"P delta proposed","Zoro":"No brand change","Sanji":"State rule pending","Robin":"Research not executed in example","Nami":"Scope unchanged","Usopp":"No implementation","Chopper":"No engineering change","Jinbe":"Consolidated example","Brook":"Scenario requires verification","Franky":"No new idea"}
+  }
+}

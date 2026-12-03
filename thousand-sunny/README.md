@@ -1,4 +1,4 @@
-# Thousand Sunny v1.0.0
+# Thousand Sunny v1.0.1
 
 **Roger + ten specialist crew members.** A portable Agent Skills package for collaborative product design, research and engineering. The character files are operational expertise playbooks, not model weight training. No external tool or service is required to load the core skill. Persistence requires an authorized writable location; actual subagents depend on the host.
 

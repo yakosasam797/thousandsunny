@@ -12,3 +12,7 @@ Reviewed 2026-12-03. These are source-level design observations, not benchmark c
 | [Agent Skills specification](https://agentskills.io/specification) | Standard frontmatter and progressive loading of references/scripts/assets | One discoverable skill, ten internal expert playbooks, optional archive utility |
 
 Supplemental source review: [Anthropic frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) informs deliberate visual direction; [Vercel React best practices](https://github.com/vercel-labs/agent-skills/blob/main/skills/react-best-practices/SKILL.md) and [web-design-guidelines](https://github.com/vercel-labs/agent-skills/blob/main/skills/web-design-guidelines/SKILL.md) inform prioritized engineering/UI checks. These are optional references, not bundled dependencies. The specialist playbooks are original operational instructions based on the agreed Sunny brief and general professional practice. They do not fine-tune or train model weights.
+
+## Packaging revision - v1.0.1
+
+Revisited the five entrypoints on 2026-12-03 for public packaging. The v1.0.1 revision adopts focused discovery, task-oriented examples, optional host metadata, explicit prerequisites, and validation evidence. Upstream content is referenced, not bundled. Sunny remains self-contained: it does not inherit agent-browser's CLI dependency, HyperFrames telemetry, Sleek authentication, or grill-me's dependency on a separate Skill tool.

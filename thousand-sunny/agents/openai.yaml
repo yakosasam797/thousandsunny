@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thousand Sunny"
+  short_description: "A product design and engineering crew with project memory"
+  default_prompt: "Use $thousand-sunny to inspect this project and coordinate the crew around my next task."

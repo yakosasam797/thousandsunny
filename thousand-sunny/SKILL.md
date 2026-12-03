@@ -1,10 +1,10 @@
 ---
 name: thousand-sunny
-description: Collaborate with Roger as a ten-specialist product design and engineering crew. Use when Roger invokes Thousand Sunny, Sunny, a crew member, or asks the crew to research, challenge, plan, design, build, review, debug or improve a product, website, app, design system or workflow. Preserve project context, brand, approved UI patterns and Roger's feedback in persistent archives; show named contributions and validate real outputs.
+description: Coordinate a ten-specialist crew for product research, design, engineering and review with persistent project archives. Use when the user invokes Thousand Sunny or Sunny, or addresses a Sunny crew member in an established crew session.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   author: "Thousand Sunny"
-compatibility: "Agent Skills hosts. Workspace read/write recommended for persistence; Python 3 optional for archive tools. Subagents, browser, design tools and web research are optional host capabilities."
+  compatibility: "Agent Skills hosts. Workspace read/write recommended for persistence; Python 3 optional for archive tools. Subagents, browser, design tools and web research are optional host capabilities."
 ---
 # Thousand Sunny — crew operating contract
 
